@@ -1,0 +1,2 @@
+# Robotic-Servo-Hand-controlled-Raspberry-Pi-5-and-Pi-camera-with-Mediapipe
+This is code for a raspberry pi 5 project involving using pi-camera and mediapipe to control a servo hand mechanism, without the use of the specialised hat. The base code was inspired by Core Electronic's work, however was editted to adhere to the Raspberry Pi Wayland OS's pi-camera configuratons and without using the servo hat. 
